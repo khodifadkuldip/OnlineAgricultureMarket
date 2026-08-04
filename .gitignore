@@ -1,0 +1,108 @@
+# ===================================================================
+# Private / Sensitive Files - DO NOT COMMIT
+# ===================================================================
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.env
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*
+config.php
+config.inc.php
+*.config.php
+db.inc.php
+
+# Database files (never commit real data)
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+*.dump
+test.db
+ecom.sql
+DATA/
+sample.csv
+
+# SMTP / API credentials
+smtp/config*
+smtp/*.json
+*.api.key
+api_key*
+apikey*
+client_secret*
+
+# Application connection/config files holding credentials
+connection.inc.php
+admin/connection.inc.php
+admin/connection*.php
+connection*.php
+
+# ===================================================================
+# Runtime / Generated
+# ===================================================================
+
+# Dependencies (reinstall with composer)
+vendor/
+
+# User uploaded / runtime media
+media/
+uploads/
+storage/
+
+# Logs
+*.log
+logs/
+
+# Cache & temp
+*.cache
+.cache/
+tmp/
+temp/
+
+# ===================================================================
+# OS / Editor
+# ===================================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vscode-server/
+
+# Notebooks / data science artifacts
+.ipynb_checkpoints/
+Untitled.ipynb
+*.ipynb_checkpoints
+__pycache__/
+*.pyc
+
+# Composer / PHP
+composer.phar
+.phpunit.result.cache
+.phpunit.cache/
+phpunit.xml
+
+# ===================================================================
+# Keep example/template files (uncomment if you add them)
+# ===================================================================
+# !.env.example
+# !connection.inc.example.php
